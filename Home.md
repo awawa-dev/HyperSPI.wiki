@@ -24,7 +24,7 @@ How to compile project using Github Action and the online editor?
 
 ---
 
-5) Change default speed (`-DSERIALCOM_SPEED=`**2000000**) to desired speed.
+5) Change default data pin (`-DDATA_PIN=`**2**) to desired output.
 
 ---
 
