@@ -40,5 +40,6 @@ How to compile project using Github Action and the online editor?
 
 ---
 
-![obraz](https://user-images.githubusercontent.com/69086569/205495660-214ca594-e1a4-4cbf-89d0-a5784a04c94c.png)
+![205495660-214ca594-e1a4-4cbf-89d0-a5784a04c94c](https://user-images.githubusercontent.com/69086569/227538744-32734c79-5d71-4a3f-8890-776005611898.png)
+
 
