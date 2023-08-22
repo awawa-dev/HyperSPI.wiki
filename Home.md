@@ -1,5 +1,7 @@
 How to compile project using Github Action and the online editor?  
 
+## If you do not follow the correct order given in the manual, the Github Action may not trigger after saving changes to the configuration file. Then you need to re-save/commit some new changes to trigger the build process if the Github action was finally enabled.
+
 1) Fork the project. You will commit all changes to your forked repository.
 
 ![obraz](https://user-images.githubusercontent.com/69086569/216564964-4669e8bb-a0a9-43de-a583-78865291baf0.png)
